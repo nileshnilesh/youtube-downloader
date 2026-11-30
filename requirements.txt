@@ -1,0 +1,4 @@
+# The [default] extra installs yt-dlp-ejs, the YouTube challenge-solver
+# component that works together with a JavaScript runtime (Deno or Node).
+# 2025.11.12 is the first release with external JS runtime support.
+yt-dlp[default]>=2025.11.12
